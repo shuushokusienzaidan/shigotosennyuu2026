@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>シゴト潜入調査 - ワークショップ</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            display: flex;
+            justify-content: center;
+        }
+
+        .container {
+            position: relative;
+            max-width: 100%;
+            width: 600px; /* 画像の読みやすさに合わせた幅 */
+            line-height: 0;
+        }
+
+        .lp-image {
+            width: 100%;
+            height: auto;
+        }
+
+        /* リンクボタンの共通設定 */
+        .apply-link {
+            position: absolute;
+            left: 10%;
+            width: 80%;
+            height: 5%; /* ボタンの高さに合わせて調整 */
+            cursor: pointer;
+            /* 背景を透明にする（確認時は background: rgba(255,0,0,0.3) にすると位置がわかります） */
+            background: rgba(0, 0, 0, 0);
+        }
+
+        /* 1つ目のボタン位置（上部） */
+        .link-top {
+            top: 14.5%;
+        }
+
+        /* 2つ目のボタン位置（下部） */
+        .link-bottom {
+            top: 88.5%;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <img src="page_1.png" alt="シゴト潜入調査 LP" class="lp-image">
+
+        <a href="https://forms.gle/C3GNPgJNXmjdvJRk7" target="_blank" class="apply-link link-top"></a>
+
+        <a href="https://forms.gle/C3GNPgJNXmjdvJRk7" target="_blank" class="apply-link link-bottom"></a>
+    </div>
+
+</body>
+</html>
